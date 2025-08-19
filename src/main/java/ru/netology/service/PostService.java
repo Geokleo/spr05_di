@@ -7,6 +7,7 @@ import ru.netology.repository.PostRepository;
 import java.util.List;
 
 public class PostService {
+  // сервис завязан на интерфейс, а не на конкретную реализацию
   private final PostRepository repository;
 
   public PostService(PostRepository repository) {
@@ -29,4 +30,3 @@ public class PostService {
     repository.removeById(id);
   }
 }
-
