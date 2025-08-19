@@ -25,7 +25,7 @@ public class MainServlet extends HttpServlet {
         final var context = new AnnotationConfigApplicationContext(JavaConfig.class);
         final var repository = context.getBean("postRepository");
         final var service = context.getBean("postService");
-        final var controller = context.getBean(PostController.class);
+        this.controller = context.getBean(PostController.class);
 
     }
     @Override
